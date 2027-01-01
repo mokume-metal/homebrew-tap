@@ -7,9 +7,9 @@
 class Mokume < Formula
   desc "Creative coding environment for Swift and Metal"
   homepage "https://github.com/mokume-metal/mokume"
-  url "https://github.com/mokume-metal/mokume/releases/download/v0.59.0/mokume-macos-arm64.tar.gz"
-  version "0.59.0"
-  sha256 "a4cec412910f90df1d6bb6bd56ac8d97cea2c1091d52d9e39e7ed0a246451c0b"
+  url "https://github.com/mokume-metal/mokume/releases/download/v0.60.0/mokume-macos-arm64.tar.gz"
+  version "0.60.0"
+  sha256 "292f3c1c8b880bcb715d58b2ea1244e1e6f8eb2b1b4152ba11d623f04aa48e74"
   license "MIT"
 
   # ライブラリが macOS 26 を最低要件にしているので、道具も同じところまでしか降りない
